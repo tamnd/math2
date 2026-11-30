@@ -2,3 +2,4 @@
 {"id":"XM9FZ0HT3E","mentions":["m2://rec/wikidata/Q861986#1"],"kind":"unknown","name":"De rerum natura","layer":"textbook","spread":1,"outcome":{"value":"out_of_scope","reason":"a book, not an item of mathematics","rule":"book","by":"m2/dev"},"history":[{"op":"add","at":"2026-10-26","by":"m2/dev"}]}
 {"id":"XM9HB09TAR","mentions":["wikipedia://en/8811#1VB5"],"kind":"statement","name":"Probabilistic uncertainty principle","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
 {"id":"XM9V563ERF","mentions":["wikipedia://en/34796035#0SK4"],"kind":"statement","name":"Forward (inner or right) Compositions Theorem","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
+{"id":"XM9XF1R454","mentions":["m2://rec/wikidata/Q142066328#1"],"kind":"unknown","name":"asymptotic notation","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-30","by":"m2/dev"}]}
