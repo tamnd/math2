@@ -2,5 +2,5 @@
 {"id":"6Z427TA77T","mentions":["m2://rec/open_logic/content/lambda-calculus/church-rosser/beta-eta-reduction.tex#lem:par-red#1"],"kind":"statement","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-01","by":"m2/v0.6.13"}]}
 {"id":"6Z4BF1AFMQ","mentions":["wikipedia://en/83842403"],"kind":"definition","name":"Kapustin–Witten equations","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
 {"id":"6Z4GEFMQHF","mentions":["wikipedia://en/643021#91GE"],"kind":"statement","name":"Extreme value theorem","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
-{"id":"6Z4KNYF3RZ","mentions":["m2://rec/wikidata/Q799001#1","wikipedia://en/4157338"],"kind":"definition","name":"Pentagrammic crossed-antiprism","layer":"textbook","spread":2,"history":[{"op":"add","at":"2026-10-26","by":"m2/dev"}]}
+{"id":"6Z4KNYF3RZ","mentions":["m2://rec/wikidata/Q799001#1","wikipedia://en/4157338"],"kind":"definition","name":"pentagrammic crossed-antiprism","layer":"textbook","spread":2,"history":[{"op":"add","at":"2026-10-26","by":"m2/dev"}]}
 {"id":"6Z4QYCE9YB","mentions":["wikipedia://en/191457#NV39"],"kind":"definition","name":"RANSAC","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}

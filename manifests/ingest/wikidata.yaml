@@ -1,8 +1,8 @@
-# The import manifest of wikidata. m2 ingest writes this file. Run m2 ingest wikidata -snapshot blake3:1cd3736f1d17b31845a83622a8dbb299c1fd61e251be94083e9c45841c9a3c7b to make the same records again.
+# The import manifest of wikidata. m2 ingest writes this file. Run m2 ingest wikidata -snapshot blake3:f6e3e70e197799cd55074363ce9114a39a4698f8285a63384ab5e7f2645ac8fd to make the same records again.
 source: wikidata
 adapter: wikidata/2
-snapshot: blake3:1cd3736f1d17b31845a83622a8dbb299c1fd61e251be94083e9c45841c9a3c7b
-records: 12302
-hash: blake3:ee58a80a44600e36539644057add0e5a57c1f301bdb847c34e33f8fabd8e74f3
+snapshot: blake3:f6e3e70e197799cd55074363ce9114a39a4698f8285a63384ab5e7f2645ac8fd
+records: 12341
+hash: blake3:80bd0088ac5ab7e7337c668276f4aa242505b97ce039635dba9682e61019fd75
 classes:
-  open: 12302
+  open: 12341
