@@ -1,3 +1,4 @@
+{"id":"V3F3274MX3","mentions":["m2://rec/wikidata/Q131809555#1"],"kind":"concept","name":"zero forcing number","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-12-14","by":"m2/dev"}]}
 {"id":"V3F3G76JGY","mentions":["wikipedia://en/17201042#FUHK"],"kind":"statement","name":"Braess's paradox","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
 {"id":"V3FA4AS667","mentions":["wikipedia://en/11353703#DC9Q"],"kind":"topic","name":"Grigory Margulis","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
 {"id":"V3FB5S94SH","mentions":["m2://rec/napkin/tex/topology/compactness.tex#ques-1#1"],"kind":"exercise","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-01","by":"m2/v0.6.13"}]}
