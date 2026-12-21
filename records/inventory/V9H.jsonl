@@ -1,5 +1,6 @@
 {"id":"V9H66R7RXJ","mentions":["m2://rec/hott_book/index/5.9/limit-of-sets#1"],"kind":"concept","name":"limit, of sets","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-01","by":"m2/v0.6.13"}]}
 {"id":"V9HG3CNRGQ","mentions":["m2://rec/wikidata/Q380748#1"],"kind":"unknown","name":"Peter Freund","layer":"textbook","spread":1,"outcome":{"value":"out_of_scope","reason":"a person, not an item of mathematics","rule":"person","by":"m2/dev"},"history":[{"op":"add","at":"2026-10-26","by":"m2/dev"}]}
+{"id":"V9HH9RWY9S","mentions":["m2://rec/wikidata/Q142031121#1"],"kind":"unknown","name":"vertical asymptote","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-12-21","by":"m2/dev"}]}
 {"id":"V9HN9E8WHS","mentions":["wikipedia://en/15409471"],"kind":"definition","name":"Occupancy grid mapping","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
 {"id":"V9HPKF8CVY","mentions":["wikipedia://en/8564483"],"kind":"definition","name":"Bogdanov–Takens bifurcation","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
 {"id":"V9HPN1C16P","mentions":["wikipedia://en/51728137#6N9H"],"kind":"statement","name":"Properties","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}

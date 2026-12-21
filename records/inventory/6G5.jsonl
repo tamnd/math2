@@ -1,4 +1,5 @@
 {"id":"6G5019XTQB","mentions":["wikipedia://en/11063933#OGPT"],"kind":"definition","name":"Definition","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
+{"id":"6G53ZFP3PC","mentions":["m2://rec/wikidata/Q141878256#1"],"kind":"unknown","name":"Ahmad Eghbal","layer":"textbook","spread":1,"outcome":{"value":"out_of_scope","reason":"a person, not an item of mathematics","rule":"person","by":"m2/dev"},"history":[{"op":"add","at":"2026-12-21","by":"m2/dev"}]}
 {"id":"6G57BYM5AX","mentions":["wikipedia://en/11035198"],"kind":"definition","name":"Discrete phase-type distribution","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
 {"id":"6G5CT5AG80","mentions":["wikipedia://en/48563756#KZSL"],"kind":"definition","name":"Spectral invariant","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
 {"id":"6G5FDV657Q","mentions":["wikipedia://en/147853#CCCI"],"kind":"unknown","name":"Newton-Laplace equation","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
