@@ -1,6 +1,7 @@
 {"id":"3AS05JDKHH","mentions":["wikipedia://en/75932839"],"kind":"topic","name":"Stefano De Marchi","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
 {"id":"3AS86AYZ3X","mentions":["wikipedia://en/3036515#HDNI"],"kind":"topic","name":"Charles Hermite","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
 {"id":"3ASEG4HRQ0","mentions":["wikipedia://en/34379814#WAKU"],"kind":"unknown","name":"Sarawakian Malay people","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
+{"id":"3ASEPTD7PT","mentions":["m2://rec/wikidata/Q9252584#1"],"kind":"topic","name":"elementary number theory","msc":["11Axx"],"layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-12-21","by":"m2/dev"}]}
 {"id":"3ASG931X97","mentions":["wikipedia://en/411215#9QPL"],"kind":"example","name":"Applications","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
 {"id":"3ASGZCMB46","mentions":["wikipedia://en/967440#8LP1"],"kind":"statement","name":"Mityagin's theorem","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
 {"id":"3ASVCNRV7V","mentions":["wikipedia://en/2016033#E5N2"],"kind":"definition","name":"Clasper (mathematics)","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}

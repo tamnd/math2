@@ -3,4 +3,5 @@
 {"id":"DEF698DKM4","mentions":["m2://rec/lebl_scv/scv.tex#proof-39#1"],"kind":"proof","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-01","by":"m2/v0.6.13"}]}
 {"id":"DEF89Z79RS","mentions":["wikipedia://en/730770"],"kind":"definition","name":"HP-42S","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
 {"id":"DEFN02RF4V","mentions":["wikipedia://en/31393808"],"kind":"definition","name":"Mehler kernel","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
+{"id":"DEFTW328V1","mentions":["m2://rec/wikidata/Q142434741#1"],"kind":"unknown","name":"Snaky Hexomino","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-12-21","by":"m2/dev"}]}
 {"id":"DEFW13FH6Y","mentions":["wikipedia://en/1013550"],"kind":"definition","name":"Quantum channel","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
