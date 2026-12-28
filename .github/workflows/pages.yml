@@ -39,7 +39,7 @@ jobs:
           repository: tamnd/wikipedia-math
           ref: main
           path: wikipedia
-      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: toolchain/go.mod
           cache-dependency-path: toolchain/go.sum
@@ -71,7 +71,7 @@ jobs:
           COMMIT: ${{ github.sha }}
         run: |
           "$RUNNER_TEMP/m2" site build -content content -spec toolchain/spec -wikipedia wikipedia -out _site -url https://tamnd.github.io/math2 -commit "$COMMIT" -date now
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: _site
 
@@ -118,7 +118,7 @@ jobs:
           repository: tamnd/wikipedia-math
           ref: main
           path: wikipedia
-      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: toolchain/go.mod
           cache-dependency-path: toolchain/go.sum
