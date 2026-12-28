@@ -1,5 +1,5 @@
 {"id":"NG46ZT4SA9","mentions":["wikipedia://en/2722105"],"kind":"definition","name":"Polarizer","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
-{"id":"NG47RRC4R0","mentions":["wikipedia://en/39781140"],"kind":"object","name":"Goldberg polyhedron","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
+{"id":"NG47RRC4R0","mentions":["m2://rec/wikidata/Q15735747#1","wikipedia://en/39781140"],"kind":"object","name":"Goldberg polyhedron","layer":"textbook","spread":2,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
 {"id":"NG49R0XJ2J","mentions":["wikipedia://en/47565351#N1BU"],"kind":"unknown","name":"Three Churches, West Virginia","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
 {"id":"NG4AAT1KFJ","mentions":["wikipedia://en/55814574"],"kind":"topic","name":"Mary N. Torrey","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
 {"id":"NG4C1F8WVX","mentions":["m2://rec/lebl_diffyqs/ch-systems.tex#exercise-52#1"],"kind":"exercise","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-01","by":"m2/v0.6.13"}]}
