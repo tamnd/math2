@@ -2,5 +2,6 @@
 {"id":"22E2M5DTA6","mentions":["wikipedia://en/48877"],"kind":"definition","name":"Code talker","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
 {"id":"22E2P35RBM","mentions":["m2://rec/napkin/tex/cats/abelian.tex#proposition-2#1"],"kind":"statement","name":"Isomorphism $\\iff$ monic and epic","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-01","by":"m2/v0.6.13"}]}
 {"id":"22EGKBY8KG","mentions":["wikipedia://en/69642430"],"kind":"definition","name":"Ultrapolynomial","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
+{"id":"22EJYPZRZ3","mentions":["m2://rec/wikidata/Q141972950#1"],"kind":"unknown","name":"Rupert property","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-12-28","by":"m2/dev"}]}
 {"id":"22ET87QA3E","mentions":["wikipedia://en/34130293#HQP8"],"kind":"unknown","name":"Bayesian control rule","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
 {"id":"22EYRVF6BT","mentions":["wikipedia://en/11350899#8SZG"],"kind":"statement","name":"Properties","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}

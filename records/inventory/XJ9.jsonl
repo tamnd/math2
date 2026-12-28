@@ -1,4 +1,4 @@
 {"id":"XJ93AH71TN","mentions":["wikipedia://en/53177801"],"kind":"topic","name":"Michael Vogelius","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
 {"id":"XJ9F7CS82S","mentions":["wikipedia://en/11399877#1UHS"],"kind":"example","name":"Examples","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
-{"id":"XJ9VXHBYPS","mentions":["m2://rec/wikidata/Q1000120#1","wikipedia://en/360136"],"kind":"definition","name":"maximal torus","layer":"textbook","spread":2,"history":[{"op":"add","at":"2026-10-26","by":"m2/dev"}]}
+{"id":"XJ9VXHBYPS","mentions":["m2://rec/wikidata/Q1000120#1","wikipedia://en/360136"],"kind":"concept","name":"maximal torus","layer":"textbook","spread":2,"history":[{"op":"add","at":"2026-10-26","by":"m2/dev"}]}
 {"id":"XJ9WPW5EG3","mentions":["m2://rec/hott_book/index/A.1/witness-to-the-truth-of-a-proposition#1"],"kind":"concept","name":"witness, to the truth of a proposition","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-01","by":"m2/v0.6.13"}]}

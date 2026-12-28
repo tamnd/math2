@@ -2,7 +2,7 @@
 {"id":"KA37NDCZKC","mentions":["m2://rec/napkin/tex/set-theory/models.tex#sproblem-1#1"],"kind":"exercise","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-01","by":"m2/v0.6.13"}]}
 {"id":"KA3DA85DVJ","mentions":["wikipedia://en/5642853"],"kind":"definition","name":"Gambling and information theory","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
 {"id":"KA3GHXNK7D","mentions":["wikipedia://en/47243817#KZPI"],"kind":"statement","name":"Theorem","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
-{"id":"KA3KA2TGHR","mentions":["wikipedia://en/4157679"],"kind":"object","name":"Great inverted snub icosidodecahedron","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
+{"id":"KA3KA2TGHR","mentions":["m2://rec/wikidata/Q147659#1","wikipedia://en/4157679"],"kind":"object","name":"great inverted snub icosidodecahedron","layer":"textbook","spread":2,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
 {"id":"KA3KE7HA14","mentions":["wikipedia://en/57242824#GYAG"],"kind":"unknown","name":"Corinna Bath","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
 {"id":"KA3WEDEMVX","mentions":["wikipedia://en/981855#MFN1"],"kind":"definition","name":"Definition","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
 {"id":"KA3X1A0GM7","mentions":["wikipedia://en/47738065#3WSZ"],"kind":"unknown","name":"Lorenzo J. Díaz","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}

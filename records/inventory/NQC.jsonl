@@ -1,1 +1,2 @@
 {"id":"NQCEQP9F82","mentions":["wikipedia://en/191457#5FIX"],"kind":"statement","name":"Herdan's law","layer":"textbook","spread":1,"history":[{"op":"add","at":"2026-11-02","by":"m2/dev"}]}
+{"id":"NQCZ3D1RW1","mentions":["m2://rec/wikidata/Q141878256#1"],"kind":"unknown","name":"Ahmad Eghbal","layer":"textbook","spread":1,"outcome":{"value":"out_of_scope","reason":"a person, not an item of mathematics","rule":"person","by":"m2/dev"},"history":[{"op":"add","at":"2026-12-28","by":"m2/dev"}]}
